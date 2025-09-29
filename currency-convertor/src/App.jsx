@@ -5,6 +5,8 @@ import useCurrencyInfo from './hooks/useCurrencyInfo'
 
 
 function App() {
+    REACT_APP_CURRENCY_CONVERTOR=I9JU23NF394R6HH
+
 
   const [amount, setAmount] = useState(0)
   const [from, setFrom] = useState("usd")
