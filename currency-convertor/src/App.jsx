@@ -1,11 +1,12 @@
 
-import { useState } from 'react'
-import { InputBox } from './components/InputBox'
-import useCurrencyInfo from './hooks/useCurrencyInfo'
+import { useState } from 'react';
+import InputBox from './components/InputBox';
+import useCurrencyInfo from './hooks/useCurrencyInfo';
 
 
 function App() {
-    REACT_APP_CURRENCY_CONVERTOR=I9JU23NF394R6HH
+
+  const API_KEY = import.meta.env.VITE_CURRENCY_CONVERTOR;
 
 
   const [amount, setAmount] = useState(0)
